@@ -1,0 +1,13 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    {{title}}
+{% endblock %}
+
+{% block body %}
+    {%if entry is None %}
+      <h1>Requested page not found</h1>
+    {%else%}
+      {{entry}}
+    {%endif%}
+{% endblock %}
